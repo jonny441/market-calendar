@@ -1,6 +1,573 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//gov-quant-pipeline//market-calendar//EN
+CALSCALE:GREGORIAN
 X-WR-CALNAME:Market Calendar
 X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20071104T020000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:holiday:2026-11-26@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:[MKT] NYSE closed — Thanksgiving Day
+DESCRIPTION:Status: confirmed\nSource: https://www.nyse.com/trade/hours-cal
+ endars\nVerified on: 2026-10-16
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:early_close:2026-11-27@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261127T130000
+DURATION:PT1H
+SUMMARY:[MKT] NYSE early close
+DESCRIPTION:Status: confirmed\nSource: https://www.nyse.com/trade/hours-cal
+ endars\nVerified on: 2026-10-16
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2c4ed0a7-52a9-57e0-8f56-1f09220e8aeb@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261210
+SUMMARY:[CB] FOMC meeting
+DESCRIPTION:Status: confirmed\nSource: https://www.federalreserve.gov/monet
+ arypolicy/fomccalendars.htm\nVerified on: 2026-12-02
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:monthly_opex:2026-12-18@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[MKT] Monthly options expiration
+DESCRIPTION:Status: rule_derived\nSource: https://www.theocc.com/clearance-
+ and-settlement/clearing/equity-options-product-specifications\nVerified on
+ : 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:quad_witching:2026-12-18@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[MKT] Quarterly expiration convergence (quad witching)
+DESCRIPTION:Status: rule_derived\nSource: https://cdn.cboe.com/resources/re
+ gulation/rule_filings/pending/2026/SR-CBOE-2026-037.pdf\nVerified on: 2026
+ -12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:early_close:2026-12-24@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261224T130000
+DURATION:PT1H
+SUMMARY:[MKT] NYSE early close
+DESCRIPTION:Status: confirmed\nSource: https://www.nyse.com/trade/hours-cal
+ endars\nVerified on: 2026-10-16
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday:2026-12-25@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:[MKT] NYSE closed — Christmas Day
+DESCRIPTION:Status: confirmed\nSource: https://www.nyse.com/trade/hours-cal
+ endars\nVerified on: 2026-10-16
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:quarter_end:2026-12-31@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[MKT] Calendar quarter end
+DESCRIPTION:Status: rule_derived\nSource: https://www.govinfo.gov/content/p
+ kg/USCODE-2025-title31/pdf/USCODE-2025-title31-subtitleI-chap11-sec1102.pd
+ f\nVerified on: 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday:2027-01-01@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[MKT] NYSE closed — New Year's Day
+DESCRIPTION:Status: confirmed\nSource: https://www.nyse.com/trade/hours-cal
+ endars\nVerified on: 2026-10-10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:monthly_opex:2027-01-15@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[MKT] Monthly options expiration
+DESCRIPTION:Status: rule_derived\nSource: https://www.theocc.com/clearance-
+ and-settlement/clearing/equity-options-product-specifications\nVerified on
+ : 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday:2027-01-18@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:[MKT] NYSE closed — Martin Luther King Jr. Day
+DESCRIPTION:Status: confirmed\nSource: https://www.nyse.com/trade/hours-cal
+ endars\nVerified on: 2026-10-10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:930e0ed5-a1a3-570d-8e75-d5455de05a8c@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270128
+SUMMARY:[CB] FOMC meeting
+DESCRIPTION:Status: tentative_official\nSource: https://www.federalreserve.
+ gov/monetarypolicy/fomccalendars.htm\nVerified on: 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday:2027-02-15@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:[MKT] NYSE closed — Washington's Birthday
+DESCRIPTION:Status: confirmed\nSource: https://www.nyse.com/trade/hours-cal
+ endars\nVerified on: 2026-10-10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:monthly_opex:2027-02-19@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:[MKT] Monthly options expiration
+DESCRIPTION:Status: rule_derived\nSource: https://www.theocc.com/clearance-
+ and-settlement/clearing/equity-options-product-specifications\nVerified on
+ : 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:bf41cb83-6cb0-5dad-b6da-3d42b3a6e0f0@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270318
+SUMMARY:[CB] FOMC meeting
+DESCRIPTION:Status: tentative_official\nSource: https://www.federalreserve.
+ gov/monetarypolicy/fomccalendars.htm\nVerified on: 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:monthly_opex:2027-03-19@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:[MKT] Monthly options expiration
+DESCRIPTION:Status: rule_derived\nSource: https://www.theocc.com/clearance-
+ and-settlement/clearing/equity-options-product-specifications\nVerified on
+ : 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:quad_witching:2027-03-19@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:[MKT] Quarterly expiration convergence (quad witching)
+DESCRIPTION:Status: rule_derived\nSource: https://cdn.cboe.com/resources/re
+ gulation/rule_filings/pending/2026/SR-CBOE-2026-037.pdf\nVerified on: 2026
+ -12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday:2027-03-26@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:[MKT] NYSE closed — Good Friday
+DESCRIPTION:Status: confirmed\nSource: https://www.nyse.com/trade/hours-cal
+ endars\nVerified on: 2026-10-10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:quarter_end:2027-03-31@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:[MKT] Calendar quarter end
+DESCRIPTION:Status: rule_derived\nSource: https://www.govinfo.gov/content/p
+ kg/USCODE-2025-title31/pdf/USCODE-2025-title31-subtitleI-chap11-sec1102.pd
+ f\nVerified on: 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:monthly_opex:2027-04-16@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:[MKT] Monthly options expiration
+DESCRIPTION:Status: rule_derived\nSource: https://www.theocc.com/clearance-
+ and-settlement/clearing/equity-options-product-specifications\nVerified on
+ : 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:5e2b8f5c-6e29-56da-a095-b0af4a2d8dc7@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:[CB] FOMC meeting
+DESCRIPTION:Status: tentative_official\nSource: https://www.federalreserve.
+ gov/monetarypolicy/fomccalendars.htm\nVerified on: 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:monthly_opex:2027-05-21@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:[MKT] Monthly options expiration
+DESCRIPTION:Status: rule_derived\nSource: https://www.theocc.com/clearance-
+ and-settlement/clearing/equity-options-product-specifications\nVerified on
+ : 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday:2027-05-31@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:[MKT] NYSE closed — Memorial Day
+DESCRIPTION:Status: confirmed\nSource: https://www.nyse.com/trade/hours-cal
+ endars\nVerified on: 2026-10-10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1511a423-82ab-5849-95af-e53bde5c9fd3@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270610
+SUMMARY:[CB] FOMC meeting
+DESCRIPTION:Status: tentative_official\nSource: https://www.federalreserve.
+ gov/monetarypolicy/fomccalendars.htm\nVerified on: 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:monthly_opex:2027-06-17@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:[MKT] Monthly options expiration
+DESCRIPTION:Status: rule_derived\nSource: https://www.theocc.com/clearance-
+ and-settlement/clearing/equity-options-product-specifications\nVerified on
+ : 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:quad_witching:2027-06-17@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:[MKT] Quarterly expiration convergence (quad witching)
+DESCRIPTION:Status: rule_derived\nSource: https://cdn.cboe.com/resources/re
+ gulation/rule_filings/pending/2026/SR-CBOE-2026-037.pdf\nVerified on: 2026
+ -12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday:2027-06-18@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:[MKT] NYSE closed — Juneteenth National Independence Day (observe
+ d)
+DESCRIPTION:Status: confirmed\nSource: https://www.nyse.com/trade/hours-cal
+ endars\nVerified on: 2026-10-10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:quarter_end:2027-06-30@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:[MKT] Calendar quarter end
+DESCRIPTION:Status: rule_derived\nSource: https://www.govinfo.gov/content/p
+ kg/USCODE-2025-title31/pdf/USCODE-2025-title31-subtitleI-chap11-sec1102.pd
+ f\nVerified on: 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday:2027-07-05@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:[MKT] NYSE closed — Independence Day (observed)
+DESCRIPTION:Status: confirmed\nSource: https://www.nyse.com/trade/hours-cal
+ endars\nVerified on: 2026-10-10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:monthly_opex:2027-07-16@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:[MKT] Monthly options expiration
+DESCRIPTION:Status: rule_derived\nSource: https://www.theocc.com/clearance-
+ and-settlement/clearing/equity-options-product-specifications\nVerified on
+ : 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:4bcafa99-5d4c-5325-914d-eae378a644ad@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270729
+SUMMARY:[CB] FOMC meeting
+DESCRIPTION:Status: tentative_official\nSource: https://www.federalreserve.
+ gov/monetarypolicy/fomccalendars.htm\nVerified on: 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:monthly_opex:2027-08-20@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:[MKT] Monthly options expiration
+DESCRIPTION:Status: rule_derived\nSource: https://www.theocc.com/clearance-
+ and-settlement/clearing/equity-options-product-specifications\nVerified on
+ : 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday:2027-09-06@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:[MKT] NYSE closed — Labor Day
+DESCRIPTION:Status: confirmed\nSource: https://www.nyse.com/trade/hours-cal
+ endars\nVerified on: 2026-10-10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a3d6f003-cb4a-5189-a44b-67fd193a2fbb@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270916
+SUMMARY:[CB] FOMC meeting
+DESCRIPTION:Status: tentative_official\nSource: https://www.federalreserve.
+ gov/monetarypolicy/fomccalendars.htm\nVerified on: 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:monthly_opex:2027-09-17@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:[MKT] Monthly options expiration
+DESCRIPTION:Status: rule_derived\nSource: https://www.theocc.com/clearance-
+ and-settlement/clearing/equity-options-product-specifications\nVerified on
+ : 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:quad_witching:2027-09-17@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:[MKT] Quarterly expiration convergence (quad witching)
+DESCRIPTION:Status: rule_derived\nSource: https://cdn.cboe.com/resources/re
+ gulation/rule_filings/pending/2026/SR-CBOE-2026-037.pdf\nVerified on: 2026
+ -12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:quarter_end:2027-09-30@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:[MKT] Calendar quarter end
+DESCRIPTION:Status: rule_derived\nSource: https://www.govinfo.gov/content/p
+ kg/USCODE-2025-title31/pdf/USCODE-2025-title31-subtitleI-chap11-sec1102.pd
+ f\nVerified on: 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:fy_start:2027-10-01@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:[FED] US federal fiscal year starts
+DESCRIPTION:Status: rule_derived\nSource: https://uscode.house.gov/view.xht
+ ml?req=granuleid:USC-prelim-title31-section1102\nVerified on: 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:monthly_opex:2027-10-15@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:[MKT] Monthly options expiration
+DESCRIPTION:Status: rule_derived\nSource: https://www.theocc.com/clearance-
+ and-settlement/clearing/equity-options-product-specifications\nVerified on
+ : 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:5c3f329c-c343-5e18-a0e0-fff64812e4f5@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271028
+SUMMARY:[CB] FOMC meeting
+DESCRIPTION:Status: tentative_official\nSource: https://www.federalreserve.
+ gov/monetarypolicy/fomccalendars.htm\nVerified on: 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:22e449a0-0e4a-5feb-9762-97824fa053a9@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271118
+SUMMARY:[CB] FOMC meeting
+DESCRIPTION:Status: tentative_official\nSource: https://www.federalreserve.
+ gov/monetarypolicy/fomccalendars.htm\nVerified on: 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:monthly_opex:2027-11-19@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:[MKT] Monthly options expiration
+DESCRIPTION:Status: rule_derived\nSource: https://www.theocc.com/clearance-
+ and-settlement/clearing/equity-options-product-specifications\nVerified on
+ : 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday:2027-11-25@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:[MKT] NYSE closed — Thanksgiving Day
+DESCRIPTION:Status: confirmed\nSource: https://www.nyse.com/trade/hours-cal
+ endars\nVerified on: 2026-10-10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:early_close:2027-11-26@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20271126T130000
+DURATION:PT1H
+SUMMARY:[MKT] NYSE early close
+DESCRIPTION:Status: confirmed\nSource: https://www.nyse.com/trade/hours-cal
+ endars\nVerified on: 2026-10-10
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

@@ -1,6 +1,184 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//gov-quant-pipeline//market-calendar//EN
+CALSCALE:GREGORIAN
 X-WR-CALNAME:Market Calendar – Key
 X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20071104T020000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2c4ed0a7-52a9-57e0-8f56-1f09220e8aeb@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261210
+SUMMARY:[CB] FOMC meeting
+DESCRIPTION:Status: confirmed\nSource: https://www.federalreserve.gov/monet
+ arypolicy/fomccalendars.htm\nVerified on: 2026-12-02
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:quad_witching:2026-12-18@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[MKT] Quarterly expiration convergence (quad witching)
+DESCRIPTION:Status: rule_derived\nSource: https://cdn.cboe.com/resources/re
+ gulation/rule_filings/pending/2026/SR-CBOE-2026-037.pdf\nVerified on: 2026
+ -12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:930e0ed5-a1a3-570d-8e75-d5455de05a8c@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270128
+SUMMARY:[CB] FOMC meeting
+DESCRIPTION:Status: tentative_official\nSource: https://www.federalreserve.
+ gov/monetarypolicy/fomccalendars.htm\nVerified on: 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:bf41cb83-6cb0-5dad-b6da-3d42b3a6e0f0@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270318
+SUMMARY:[CB] FOMC meeting
+DESCRIPTION:Status: tentative_official\nSource: https://www.federalreserve.
+ gov/monetarypolicy/fomccalendars.htm\nVerified on: 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:quad_witching:2027-03-19@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:[MKT] Quarterly expiration convergence (quad witching)
+DESCRIPTION:Status: rule_derived\nSource: https://cdn.cboe.com/resources/re
+ gulation/rule_filings/pending/2026/SR-CBOE-2026-037.pdf\nVerified on: 2026
+ -12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:5e2b8f5c-6e29-56da-a095-b0af4a2d8dc7@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:[CB] FOMC meeting
+DESCRIPTION:Status: tentative_official\nSource: https://www.federalreserve.
+ gov/monetarypolicy/fomccalendars.htm\nVerified on: 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:1511a423-82ab-5849-95af-e53bde5c9fd3@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270610
+SUMMARY:[CB] FOMC meeting
+DESCRIPTION:Status: tentative_official\nSource: https://www.federalreserve.
+ gov/monetarypolicy/fomccalendars.htm\nVerified on: 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:quad_witching:2027-06-17@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:[MKT] Quarterly expiration convergence (quad witching)
+DESCRIPTION:Status: rule_derived\nSource: https://cdn.cboe.com/resources/re
+ gulation/rule_filings/pending/2026/SR-CBOE-2026-037.pdf\nVerified on: 2026
+ -12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:4bcafa99-5d4c-5325-914d-eae378a644ad@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270729
+SUMMARY:[CB] FOMC meeting
+DESCRIPTION:Status: tentative_official\nSource: https://www.federalreserve.
+ gov/monetarypolicy/fomccalendars.htm\nVerified on: 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:a3d6f003-cb4a-5189-a44b-67fd193a2fbb@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270916
+SUMMARY:[CB] FOMC meeting
+DESCRIPTION:Status: tentative_official\nSource: https://www.federalreserve.
+ gov/monetarypolicy/fomccalendars.htm\nVerified on: 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:quad_witching:2027-09-17@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:[MKT] Quarterly expiration convergence (quad witching)
+DESCRIPTION:Status: rule_derived\nSource: https://cdn.cboe.com/resources/re
+ gulation/rule_filings/pending/2026/SR-CBOE-2026-037.pdf\nVerified on: 2026
+ -12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:5c3f329c-c343-5e18-a0e0-fff64812e4f5@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271028
+SUMMARY:[CB] FOMC meeting
+DESCRIPTION:Status: tentative_official\nSource: https://www.federalreserve.
+ gov/monetarypolicy/fomccalendars.htm\nVerified on: 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:22e449a0-0e4a-5feb-9762-97824fa053a9@gov-quant-pipeline
+DTSTAMP:20261202T053055Z
+LAST-MODIFIED:20261202T053055Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271118
+SUMMARY:[CB] FOMC meeting
+DESCRIPTION:Status: tentative_official\nSource: https://www.federalreserve.
+ gov/monetarypolicy/fomccalendars.htm\nVerified on: 2026-12-02
+STATUS:TENTATIVE
+END:VEVENT
 END:VCALENDAR
