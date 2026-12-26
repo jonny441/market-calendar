@@ -22,32 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:monthly_opex:2026-12-18@gov-quant-pipeline
-DTSTAMP:20261202T053055Z
-LAST-MODIFIED:20261202T053055Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:[MKT] Monthly options expiration
-DESCRIPTION:Status: rule_derived\nSource: https://www.theocc.com/clearance-
- and-settlement/clearing/equity-options-product-specifications\nVerified on
- : 2026-12-02
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:quad_witching:2026-12-18@gov-quant-pipeline
-DTSTAMP:20261202T053055Z
-LAST-MODIFIED:20261202T053055Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:[MKT] Quarterly expiration convergence (quad witching)
-DESCRIPTION:Status: rule_derived\nSource: https://cdn.cboe.com/resources/re
- gulation/rule_filings/pending/2026/SR-CBOE-2026-037.pdf\nVerified on: 2026
- -12-02
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
 UID:early_close:2026-12-24@gov-quant-pipeline
 DTSTAMP:20261202T053055Z
 LAST-MODIFIED:20261202T053055Z
